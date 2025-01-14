@@ -80,7 +80,10 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
-  
+
+## Leetcode Stats<br>
+![LeetCode Stats](https://leetcard.jacoblin.cool/sanidhya_varshney?theme=light&font=Martel%20Sans&ext=contest)
+
 ## Github Stats<br>
   
 
