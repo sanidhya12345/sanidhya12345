@@ -40,7 +40,7 @@
   
 ## Github Trophies<br>
 <p align="center">
-  <img alig src="https://github-profile-trophy.vercel.app/?username=sanidhya12345&theme=onedark" />
+  <img alig src="https://github-trophies.vercel.app/?username=sanidhya12345" />
 </p>
 
 ## Developers/Forums<br>
@@ -92,7 +92,7 @@
 <p><img align="left" src="https://github-readme-stats-eight-theta.vercel.app/api?username=sanidhya12345&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" /></p><br>
 <p><a href="https://holopin.io/@sanidhya12345"><img src="https://holopin.me/sanidhya12345" alt="@sanidhya12345&#39;s Holopin board"></a></p>
 
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=sanidhya12345)
+[![GitHub Streak](https://streak-stats.demolab.com?user=sanidhya12345&theme=onedark)](https://git.io/streak-stats)
 
 <a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="sanidhya12345's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=sanidhya12345&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a>
   
