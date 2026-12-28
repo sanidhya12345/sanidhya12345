@@ -1,99 +1,72 @@
-<p align=”center”>
+<p align="center"> <img src="https://github.com/sanidhya12345/sanidhya12345/blob/main/github-contribution-grid-snake.gif" alt="GitHub Contribution Snake" /> </p>
 
-<img src="https://github.com/sanidhya12345/sanidhya12345/blob/main/github-contribution-grid-snake.gif" alt="my banner">
+<h1 align="center">Hi 👋, I'm Sanidhya Varshney</h1> <h3 align="center">M.Tech CSE (AMU) • Digital Forensics • Blue Team / SOC • Applied AI Security</h3>
 
-</p>
-<p align='center'>
+<p align="center"> <a href="https://sanidhya12345.github.io"> <img src="https://img.shields.io/badge/🛡️%20Cyber%20Defender%20Portfolio-sanidhya12345.github.io-00e5ff?style=for-the-badge&logo=github" alt="Live Portfolio" /> </a> <a href="https://www.linkedin.com/in/sanidhya-varshney-33489b190/"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a> </p>
 
-![](https://komarev.com/ghpvc/?username=sanidhya12345&color=red)
-![](https://visitor-badge.glitch.me/badge?page_id=sanidhya12345.sanidhya12345)
-![](https://img.shields.io/github/commit-activity/w/sanidhya12345/CPlusPlus)
-[![Codacy Badge](https://app.codacy.com/project/badge/Grade/e4cba38025e54cca9cb5f787459c16df)](https://app.codacy.com/gh/sanidhya12345/DSA-PREP/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
-![](https://img.shields.io/jetbrains/plugin/r/stars/11941)
-![](https://img.shields.io/github/languages/top/sanidhya12345/Competitive-Programming)
-![](https://img.shields.io/github/languages/count/sanidhya12345/MiniProject-1?color=green&style=flat)
-![](https://img.shields.io/website?style=flat&url=https%3A%2F%2Fsanidhya12345.github.io%2FMiniProject-1%2F)
+<p align="center"> <img src="https://komarev.com/ghpvc/?username=sanidhya12345&color=00e5ff&style=flat-square" alt="Profile Views" /> <img src="https://img.shields.io/badge/UGC%20NET%20JRF-99.82%20Percentile-10b981?style=flat-square" alt="UGC NET JRF" /> <img src="https://img.shields.io/badge/GATE%20CS-2024%20%26%202025-f59e0b?style=flat-square" alt="GATE CS" /> <a href="https://app.codacy.com/gh/sanidhya12345/DSA-PREP/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade"> <img src="https://app.codacy.com/project/badge/Grade/e4cba38025e54cca9cb5f787459c16df" alt="Codacy Badge" /> </a> </p>
 
-<h2> About Me</h2>
-  <img src="https://octodex.github.com/images/codercat.jpg" href="https://github.com/sanidhya12345" alt="CoDiNg RocKs"  width="430px" height="430px" align="right" style="margin-bottom: 1000px;"/>
-- 🔭 I’m currently working on HTML,Css,Javascript,Flask and React etc.<br>
-- 🌱 I’m currently learning DSA and Spring Boot<br>
-- 💬 Ask me about Java,Javascript,Python,Flask,React,DSAS<br>
-- 📫 How to reach me: varshneysanidhya@gmail.com
-  
+---
 
+## 👨‍💻 About Me
 
-<h2> Connect with me </h2>
-<p align="left">
-  <a href="https://www.linkedin.com/in/sanidhya-varshney-33489b190/">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  <a href="https://www.instagram.com/sanidhyavarshney/">
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
-</p>
+<img src="https://octodex.github.com/images/codercat.jpg" alt="Coding Rocks" width="260px" align="right" />
 
-  
-<p align=center>
-<em>Don't hesitate to get in touch!</em>
-</p>
-  
-## Github Trophies<br>
-<p align="center">
-  <img alig src="https://github-trophies.vercel.app/?username=sanidhya12345" />
-</p>
+* 🎓 Pursuing **M.Tech in Computer Engineering** at **Aligarh Muslim University** (10.0 CPI) & serving as a **Graduate Teaching Assistant**.
+* 🛡️ Focusing on **Digital Forensics (DFIR), SOC Threat Triage, Anti-Fraud Engineering, and Computer Vision**.
+* 🔬 Currently building hands-on **Cybersecurity & Forensics Labs** hosted live at **[sanidhya12345.github.io](https://sanidhya12345.github.io)**.
+* 🧠 Qualified **GATE CS (2024 & 2025)** and secured **99.82 percentile in UGC NET JRF (Computer Science)**.
+* 💬 Ask me about **Python, Digital Forensics, Phishing/Smishing Triage, Flask, React, OpenCV, and Deep Learning**.
+* 📫 Reach me at: **varshneysanidhya@gmail.com**
 
-## Developers/Forums<br>
-![CodeChef](https://img.shields.io/badge/CodeChef-%23964B00.svg?style=flat&logo=CodeChef&logoColor=white)
-![Codeforces](https://img.shields.io/badge/Codeforces-445f9d?style=flat&logo=Codeforces&logoColor=white)
-![CodePen](https://img.shields.io/badge/Codepen-000000?style=flat&logo=codepen&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=flat&logo=LeetCode&logoColor=#d16c06)
-![Hackerearth](https://img.shields.io/badge/HackerEarth-%232C3454.svg?&style=flat&logo=HackerEarth&logoColor=Blue)
-![Hackerrank](https://img.shields.io/badge/-Hackerrank-2EC866?style=flat&logo=HackerRank&logoColor=white)
+<br clear="right" />
 
-## Languages and Tools<br>
-![JavaScript](https://img.shields.io/badge/-JavaScript%20-blue?style=flat&logo=javascript)
-![Nodejs](https://img.shields.io/badge/-Nodejs-black?style=flat&logo=Node.js)
-![Python](https://img.shields.io/badge/-Python-black?style=flat&logo=Python)
-![Java](https://img.shields.io/badge/-java-E34A86?style=flat&logo=Java)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat&logo=bootstrap)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-black?style=flat&logo=google-cloud)
-![Git](https://img.shields.io/badge/-Git-black?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)
-![GitLab](https://img.shields.io/badge/-GitLab-FCA121?style=flat&logo=gitlab)
-![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=flat&logo=Raspberry-Pi)
-![Atom](https://img.shields.io/badge/Atom-%2366595C.svg?style=flat&logo=atom&logoColor=white)
-![CodePen](https://img.shields.io/badge/CodePen-white?style=flat&logo=codepen&logoColor=black)
-![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?style=flat&logo=Eclipse&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=flat&logo=intellij-idea&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=flat&logo=jupyter&logoColor=white)
-![PyCharm](https://img.shields.io/badge/pycharm-143?style=flat&logo=pycharm&logoColor=black&color=black&labelColor=green)
-![Sublime Text](https://img.shields.io/badge/sublime_text-%23575757.svg?style=flat&logo=sublime-text&logoColor=important)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)
-![Kali](https://img.shields.io/badge/Kali-268BEE?style=flat&logo=kalilinux&logoColor=white)
-![Google Drive](https://img.shields.io/badge/Google%20Drive-4285F4?style=flat&logo=googledrive&logoColor=white)
-![Mega.nz](https://img.shields.io/badge/Mega-%23D90007.svg?style=flat&logo=Mega&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat&logo=Firebase&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white)
+---
 
-## Leetcode Stats<br>
-![LeetCode Stats](https://leetcard.jacoblin.cool/sanidhya_varshney?theme=light&font=Martel%20Sans&ext=contest)
+## 🛡️ Featured Cybersecurity Labs
 
-## Github Stats<br>
-  
+Explore full interactive walkthroughs, defanged IOCs, MITRE ATT&CK mappings, and SOC remediation playbooks on my **[Live Cyber Defender Portfolio](https://sanidhya12345.github.io)**:
 
-<p><img align="left" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sanidhya12345&layout=compact&langs_count=8&theme=algolia" alt="sanidhya12345" /></p>
-<p> <img align="right" src="https://github.com/sanidhya12345/sanidhya12345/blob/main/53002571759664.png" width="300px" height="300px"/></p>
-<p><img align="left" src="https://github-readme-stats-eight-theta.vercel.app/api?username=sanidhya12345&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" /></p><br>
-<p><a href="https://holopin.io/@sanidhya12345"><img src="https://holopin.me/sanidhya12345" alt="@sanidhya12345&#39;s Holopin board"></a></p>
+| Lab | Focus Area | MITRE ATT&CK | Result |
+| :--- | :--- | :--- | :---: |
+| **Email Phishing Triage Lab** | Header alignment, lookalike domains, `.pdf.exe` & BEC detection | `T1566.001`, `T1566.002`, `T1036.007` | **100% (6/6)** |
+| **SMS Smishing Simulation** | Mobile threat triage, shortened URLs, bank & IRS impersonation | `Mobile T1660` | **100% (6/6)** |
+| **TryHackMe — Advent of Cyber** | Windows user account auditing & persistence checks | `T1136.001`, `T1098` | **Completed** |
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=sanidhya12345&theme=onedark)](https://git.io/streak-stats)
+---
 
-<a href="https://github.com/ashutosh00710/github-readme-activity-graph"><img alt="sanidhya12345's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=sanidhya12345&bg_color=1F222E&color=F8D866&line=F85D7F&point=FFFFFF&hide_border=true" /></a>
-  
+## 🛠️ Languages, Security & Dev Stack
+
+**Languages & Web:** ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/-Java-E34A86?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?style=flat-square&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**AI / Forensics / Databases:** ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase-039BE5?style=flat-square&logo=firebase&logoColor=white)
+
+**Security, OS & Tools:** ![Kali Linux](https://img.shields.io/badge/-Kali%20Linux-268BEE?style=flat-square&logo=kalilinux&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Jupyter](https://img.shields.io/badge/-Jupyter-FA0F00?style=flat-square&logo=jupyter&logoColor=white)
+
+---
+
+## 🌐 Connect & Coding Profiles
+
+<p align="left"> <a href="https://www.linkedin.com/in/sanidhya-varshney-33489b190/"> <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /> </a> <a href="https://www.instagram.com/sanidhyavarshney/"> <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" /> </a> </p>
+
+![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=flat-square&logo=LeetCode&logoColor=#d16c06) ![Codeforces](https://img.shields.io/badge/Codeforces-445f9d?style=flat-square&logo=Codeforces&logoColor=white) ![CodeChef](https://img.shields.io/badge/CodeChef-%23964B00.svg?style=flat-square&logo=CodeChef&logoColor=white) ![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=HackerRank&logoColor=white) ![HackerEarth](https://img.shields.io/badge/HackerEarth-%232C3454.svg?style=flat-square&logo=HackerEarth&logoColor=Blue)
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center"> <img src="https://github-trophies.vercel.app/?username=sanidhya12345&theme=onedark&no-frame=true" alt="GitHub Trophies" /> </p>
+
+## 📊 LeetCode & GitHub Stats
+
+<p align="center"> <img src="https://leetcard.jacoblin.cool/sanidhya_varshney?theme=dark&font=Martel%20Sans&ext=contest" alt="LeetCode Stats" /> </p>
+
+<p align="center"> <img height="175" src="https://github-readme-stats-eight-theta.vercel.app/api?username=sanidhya12345&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="GitHub Stats" /> <img height="175" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=sanidhya12345&layout=compact&langs_count=8&theme=algolia" alt="Top Languages" /> </p>
+
+<p align="center"> <a href="https://git.io/streak-stats"> <img src="https://streak-stats.demolab.com?user=sanidhya12345&theme=onedark" alt="GitHub Streak" /> </a> </p>
+
+<p align="center"> <a href="https://holopin.io/@sanidhya12345"> <img src="https://holopin.me/sanidhya12345" alt="@sanidhya12345's Holopin board" /> </a> </p>
+
+<p align="center"> <a href="https://github.com/ashutosh00710/github-readme-activity-graph"> <img alt="sanidhya12345's Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph/?username=sanidhya12345&bg_color=1F222E&color=00E5FF&line=10B981&point=FFFFFF&hide_border=true" /> </a> </p>
+
 <img height="120" alt="Thanks for visiting me" width="100%" src="https://raw.githubusercontent.com/BrunnerLivio/brunnerlivio/master/images/marquee.svg" />
