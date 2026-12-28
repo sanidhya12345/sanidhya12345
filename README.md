@@ -1,4 +1,4 @@
-<p align="center"> <img src="https://github.com/sanidhya12345/sanidhya12345/blob/main/github-contribution-grid-snake.gif" alt="GitHub Contribution Snake" /> </p>
+<p align="center"> <img src="https://github.com/sanidhya12345/sanidhya12345/blob/main/banner.png" alt="GitHub Contribution Snake" /> </p>
 
 <h1 align="center">Hi 👋, I'm Sanidhya Varshney</h1> <h3 align="center">M.Tech CSE (AMU) • Digital Forensics • Blue Team / SOC • Applied AI Security</h3>
 
